@@ -82,6 +82,12 @@ class Login extends Component {
   }
 
   render() {
+    // --- INICIO DE LÍNEAS AGREGADAS SEGÚN INSTRUCCIONES (Aprox. Línea 70) ---
+    console.error("ESTE LOGIN NO VA A FUNCIONAR YA QUE UTILIZA UNA BASE DA DATOS MYSQL");
+    console.info("ALUMNO: JUAN PEREZ SOSA PARCIAL 2");
+    console.log("Consulta la configuración del proyecto en https://www.youtube.com/watch?v=tNcWX9qPcCM");
+    // --- FIN DE LÍNEAS AGREGADAS ---
+
     return (
       <div className="col-md-12">
         <div className="card card-container">
