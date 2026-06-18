@@ -80,7 +80,7 @@ class Login extends Component {
       });
     }
   }
-
+   ///hola soy un comapeñor
   render() {
     // --- INICIO DE LÍNEAS AGREGADAS SEGÚN INSTRUCCIONES (Aprox. Línea 70) ---
     console.error("ESTE LOGIN NO VA A FUNCIONAR YA QUE UTILIZA UNA BASE DA DATOS MYSQL");
