@@ -80,11 +80,11 @@ class Login extends Component {
       });
     }
   }
-   ///hola soy un comapeñor
+   ///hola soy uli
   render() {
     // --- INICIO DE LÍNEAS AGREGADAS SEGÚN INSTRUCCIONES (Aprox. Línea 70) ---
     console.error("ESTE LOGIN NO VA A FUNCIONAR YA QUE UTILIZA UNA BASE DA DATOS MYSQL");
-    console.info("ALUMNO: JUAN PEREZ SOSA PARCIAL 2");
+    console.info("ALUMNO: gomez aguirre eli gabriel");
     console.log("Consulta la configuración del proyecto en https://www.youtube.com/watch?v=tNcWX9qPcCM");
     // --- FIN DE LÍNEAS AGREGADAS ---
 
